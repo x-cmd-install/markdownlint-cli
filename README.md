@@ -30,8 +30,8 @@ Overall score: **4.6 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Code-Review** (4/10) — Found 2/5 approved changesets -- score normalized to 4
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.50.1` (2026-11-22)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
@@ -50,18 +50,28 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 462 · **Open PRs**: 4 · **Closed issues**: 178 · **Open issues**: 20 · **Commits**: 757
+- **Releases**: 66 · **Merged PRs**: 464 · **Open PRs**: 4 · **Closed issues**: 178 · **Open issues**: 20 · **Commits**: 759
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 15 | 1 | 0 | 0 | 15 |
-| last60d | 2026-10-01 | 2 | 26 | 1 | 2 | 0 | 28 |
-| 90d | 2026-09-01 | 2 | 33 | 1 | 3 | 0 | 38 |
-| last180d | 2026-06-03 | 4 | 58 | 1 | 6 | 4 | 71 |
-| 360d | 2025-12-05 | 6 | 95 | 1 | 15 | 4 | 114 |
-| last720d | 2024-12-10 | 9 | 146 | 2 | 30 | 4 | 185 |
+| 30d | 2026-11-01 | 1 | 17 | 1 | 0 | 0 | 17 |
+| last60d | 2026-10-02 | 2 | 27 | 1 | 2 | 0 | 30 |
+| 90d | 2026-09-02 | 2 | 35 | 1 | 3 | 0 | 40 |
+| last180d | 2026-06-04 | 4 | 60 | 1 | 6 | 4 | 73 |
+| 360d | 2025-12-06 | 6 | 97 | 1 | 15 | 4 | 116 |
+| last720d | 2024-12-11 | 9 | 148 | 2 | 30 | 4 | 186 |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/markdownlint-cli). **4** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.49.1` | ⚠️ outdated |
+| Homebrew | `0.50.1` | ✅ latest |
+| Nix unstable | `0.50.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +82,4 @@ Install metadata for markdownlint-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:34:27Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:30:47Z._
