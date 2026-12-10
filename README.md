@@ -56,12 +56,22 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 15 | 0 | 0 | 0 | 16 |
-| last60d | 2026-10-10 | 2 | 30 | 1 | 2 | 0 | 31 |
-| 90d | 2026-09-10 | 2 | 38 | 1 | 3 | 0 | 42 |
-| last180d | 2026-06-12 | 4 | 63 | 1 | 9 | 0 | 76 |
-| 360d | 2025-12-14 | 5 | 100 | 1 | 17 | 0 | 117 |
-| last720d | 2024-12-19 | 9 | 151 | 2 | 34 | 0 | 189 |
+| 30d | 2026-11-10 | 1 | 14 | 0 | 0 | 0 | 16 |
+| last60d | 2026-10-11 | 2 | 30 | 1 | 2 | 0 | 31 |
+| 90d | 2026-09-11 | 2 | 38 | 1 | 3 | 0 | 42 |
+| last180d | 2026-06-13 | 4 | 63 | 1 | 9 | 0 | 76 |
+| 360d | 2025-12-15 | 5 | 100 | 1 | 17 | 0 | 117 |
+| last720d | 2024-12-20 | 9 | 151 | 2 | 34 | 0 | 189 |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/markdownlint-cli). **5** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.49.1` | ⚠️ outdated |
+| Homebrew | `0.50.1` | ✅ latest |
+| Nix unstable | `0.50.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +82,4 @@ Install metadata for markdownlint-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T08:57:36Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T12:24:47Z._
