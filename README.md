@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,113 · **Forks**: 110 · **Open issues**: 198 · **Contributors**: 41
+- **Stars**: 1,113 · **Forks**: 111 · **Open issues**: 198 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 473 · **Open PRs**: 5 · **Closed issues**: 182 · **Open issues**: 16 · **Commits**: 768
+- **Releases**: 66 · **Merged PRs**: 473 · **Open PRs**: 6 · **Closed issues**: 182 · **Open issues**: 16 · **Commits**: 768
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 11 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-27 | 1 | 26 | 2 | 1 | 0 | 28 |
-| 90d | 2026-09-27 | 2 | 39 | 2 | 3 | 0 | 43 |
-| last180d | 2026-06-29 | 3 | 63 | 2 | 9 | 0 | 74 |
-| 360d | 2025-12-31 | 5 | 104 | 2 | 16 | 0 | 121 |
-| last720d | 2025-01-05 | 9 | 152 | 3 | 34 | 0 | 189 |
+| 30d | 2026-11-27 | 0 | 11 | 3 | 0 | 0 | 11 |
+| last60d | 2026-10-28 | 1 | 26 | 3 | 1 | 0 | 28 |
+| 90d | 2026-09-28 | 2 | 37 | 3 | 3 | 0 | 43 |
+| last180d | 2026-06-30 | 3 | 63 | 3 | 9 | 0 | 74 |
+| 360d | 2026-01-01 | 5 | 104 | 3 | 16 | 0 | 121 |
+| last720d | 2025-01-06 | 9 | 152 | 4 | 34 | 0 | 189 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for markdownlint-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T04:03:13Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T03:45:59Z._
