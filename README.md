@@ -14,12 +14,12 @@ x install markdownlint-cli
 
 ## Code insight
 
-Total: **8,676** lines of code across **33** files in the top 5 languages.
+Total: **8,703** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 7,540 | 0 | 3 | 14 |
-| JavaScript | 1,092 | 34 | 147 | 11 |
+| JavaScript | 1,119 | 33 | 151 | 11 |
 | Yaml | 20 | 0 | 1 | 4 |
 | Toml | 17 | 0 | 5 | 3 |
 | Dockerfile | 7 | 0 | 6 | 1 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.50.1` (2026-11-22)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 1,113 · **Forks**: 111 · **Open issues**: 198 · **Contributors**: 41
+- **Stars**: 1,112 · **Forks**: 111 · **Open issues**: 198 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 473 · **Open PRs**: 6 · **Closed issues**: 182 · **Open issues**: 16 · **Commits**: 768
+- **Releases**: 66 · **Merged PRs**: 475 · **Open PRs**: 4 · **Closed issues**: 182 · **Open issues**: 16 · **Commits**: 771
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 11 | 3 | 0 | 0 | 11 |
-| last60d | 2026-10-28 | 1 | 26 | 3 | 1 | 0 | 28 |
-| 90d | 2026-09-28 | 2 | 37 | 3 | 3 | 0 | 43 |
-| last180d | 2026-06-30 | 3 | 63 | 3 | 9 | 0 | 74 |
-| 360d | 2026-01-01 | 5 | 104 | 3 | 16 | 0 | 121 |
-| last720d | 2025-01-06 | 9 | 152 | 4 | 34 | 0 | 189 |
+| 30d | 2026-11-28 | 0 | 13 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-29 | 1 | 28 | 1 | 1 | 0 | 29 |
+| 90d | 2026-09-29 | 2 | 39 | 1 | 3 | 0 | 43 |
+| last180d | 2026-07-01 | 3 | 65 | 1 | 9 | 0 | 73 |
+| 360d | 2026-01-02 | 5 | 106 | 1 | 16 | 0 | 124 |
+| last720d | 2025-01-07 | 9 | 154 | 2 | 34 | 0 | 192 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for markdownlint-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T03:45:59Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T04:09:57Z._
