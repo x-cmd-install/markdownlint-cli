@@ -26,13 +26,13 @@ Total: **8,703** lines of code across **33** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 2/5 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -42,26 +42,36 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.50.1` (2026-11-22)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 1,113 · **Forks**: 111 · **Open issues**: 198 · **Contributors**: 41
+- **Stars**: 1,114 · **Forks**: 112 · **Open issues**: 198 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 479 · **Open PRs**: 4 · **Closed issues**: 182 · **Open issues**: 16 · **Commits**: 775
+- **Releases**: 66 · **Merged PRs**: 481 · **Open PRs**: 5 · **Closed issues**: 182 · **Open issues**: 16 · **Commits**: 777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 15 | 1 | 0 | 0 | 16 |
-| last60d | 2026-10-31 | 1 | 32 | 1 | 0 | 0 | 33 |
-| 90d | 2026-10-01 | 2 | 43 | 1 | 2 | 0 | 47 |
-| last180d | 2026-07-03 | 3 | 69 | 1 | 9 | 0 | 77 |
-| 360d | 2026-01-04 | 5 | 110 | 1 | 16 | 0 | 128 |
-| last720d | 2025-01-09 | 9 | 158 | 2 | 34 | 0 | 196 |
+| 30d | 2026-12-01 | 0 | 17 | 2 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 1 | 34 | 2 | 0 | 0 | 35 |
+| 90d | 2026-10-02 | 2 | 44 | 2 | 2 | 0 | 49 |
+| last180d | 2026-07-04 | 3 | 71 | 2 | 9 | 0 | 79 |
+| 360d | 2026-01-05 | 5 | 112 | 2 | 16 | 0 | 130 |
+| last720d | 2025-01-10 | 9 | 160 | 3 | 34 | 0 | 197 |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/markdownlint-cli). **7** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.50.1` | ✅ latest |
+| Homebrew | `0.50.1` | ✅ latest |
+| Nix unstable | `0.50.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +82,4 @@ Install metadata for markdownlint-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:28:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:37:31Z._

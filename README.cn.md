@@ -26,13 +26,13 @@ x install markdownlint-cli
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.6 / 10**
+总评分: **5 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 2/5 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -42,26 +42,36 @@ x install markdownlint-cli
 ## 发布
 
 - **最新版本**: `v0.50.1` (2026-11-22)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-31
 
 ## 流行度
 
-- **Star**: 1,113 · **Fork**: 111 · **开放 issue**: 198 · **贡献者**: 41
+- **Star**: 1,114 · **Fork**: 112 · **开放 issue**: 198 · **贡献者**: 41
 
 ## 累计统计
 
-- **发布数**: 66 · **已合并 PR**: 479 · **开放 PR**: 4 · **已关闭 issue**: 182 · **开放 issue**: 16 · **提交数**: 775
+- **发布数**: 66 · **已合并 PR**: 481 · **开放 PR**: 5 · **已关闭 issue**: 182 · **开放 issue**: 16 · **提交数**: 777
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 15 | 1 | 0 | 0 | 16 |
-| last60d | 2026-10-31 | 1 | 32 | 1 | 0 | 0 | 33 |
-| 90d | 2026-10-01 | 2 | 43 | 1 | 2 | 0 | 47 |
-| last180d | 2026-07-03 | 3 | 69 | 1 | 9 | 0 | 77 |
-| 360d | 2026-01-04 | 5 | 110 | 1 | 16 | 0 | 128 |
-| last720d | 2025-01-09 | 9 | 158 | 2 | 34 | 0 | 196 |
+| 30d | 2026-12-01 | 0 | 17 | 2 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 1 | 34 | 2 | 0 | 0 | 35 |
+| 90d | 2026-10-02 | 2 | 44 | 2 | 2 | 0 | 49 |
+| last180d | 2026-07-04 | 3 | 71 | 2 | 9 | 0 | 79 |
+| 360d | 2026-01-05 | 5 | 112 | 2 | 16 | 0 | 130 |
+| last720d | 2025-01-10 | 9 | 160 | 3 | 34 | 0 | 197 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/markdownlint-cli) 上共有 **16** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.50.1` | ✅ latest |
+| Homebrew | `0.50.1` | ✅ latest |
+| Nix unstable | `0.50.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -72,4 +82,4 @@ markdownlint-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T04:29:01Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T04:37:31Z._
