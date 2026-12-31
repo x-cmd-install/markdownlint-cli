@@ -9,14 +9,47 @@
     - bruno.nixpkgs@belanyi.fr
   licenses:
     - MIT
+- repo: nix_stable_25_05
+  srcname: markdownlint-cli
+  visiblename: markdownlint-cli
+  version: 0.44.0
+  origversion: null
+  status: outdated
+  summary: Command line interface for MarkdownLint
+  maintainers:
+    - bruno.nixpkgs@belanyi.fr
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: markdownlint-cli
+  visiblename: markdownlint-cli
+  version: 0.46.0
+  origversion: null
+  status: outdated
+  summary: Command line interface for MarkdownLint
+  maintainers:
+    - bruno.nixpkgs@belanyi.fr
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: markdownlint-cli
+  visiblename: markdownlint-cli
+  version: 0.40.0
+  origversion: null
+  status: outdated
+  summary: Command line interface for MarkdownLint
+  maintainers:
+    - bruno.nixpkgs@belanyi.fr
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: markdownlint-cli
   binname: markdownlint-cli
   visiblename: markdownlint-cli
-  version: 0.49.1
-  origversion: 0.49.1-1
-  status: outdated
+  version: 0.50.1
+  origversion: 0.50.1-1
+  status: newest
   summary: Command-line interface for MarkdownLint
   licenses:
     - MIT
@@ -96,43 +129,10 @@
   srcname: markdownlint-cli
   binname: markdownlint-cli
   visiblename: markdownlint-cli
-  version: 0.49.1
-  origversion: 0.49.1-1
-  status: outdated
+  version: 0.50.1
+  origversion: 0.50.1-1
+  status: newest
   summary: Command-line interface for MarkdownLint
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: markdownlint-cli
-  visiblename: markdownlint-cli
-  version: 0.40.0
-  origversion: null
-  status: outdated
-  summary: Command line interface for MarkdownLint
-  maintainers:
-    - bruno.nixpkgs@belanyi.fr
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: markdownlint-cli
-  visiblename: markdownlint-cli
-  version: 0.44.0
-  origversion: null
-  status: outdated
-  summary: Command line interface for MarkdownLint
-  maintainers:
-    - bruno.nixpkgs@belanyi.fr
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: markdownlint-cli
-  visiblename: markdownlint-cli
-  version: 0.46.0
-  origversion: null
-  status: outdated
-  summary: Command line interface for MarkdownLint
-  maintainers:
-    - bruno.nixpkgs@belanyi.fr
   licenses:
     - MIT
 - repo: nix_stable_26_05
