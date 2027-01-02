@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.50.1"
   latestRelease: "v0.50.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T04:52:50Z
+  collectedAt: 2027-01-02T04:22:47Z
 timeline:
   created: 2016-01-19
   lastCommit: 2026-12-31
@@ -28,7 +28,7 @@ language:
 totalBytes: 54184
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 18
     openPR: 3
@@ -36,7 +36,7 @@ recent:
     openIssue: 0
     commit: 19
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 33
     openPR: 3
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 36
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 45
     openPR: 3
@@ -52,15 +52,15 @@ recent:
     openIssue: 0
     commit: 50
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 3
-    mergedPR: 72
+    mergedPR: 70
     openPR: 3
     closedIssue: 9
     openIssue: 0
     commit: 80
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 5
     mergedPR: 113
     openPR: 3
@@ -68,7 +68,7 @@ recent:
     openIssue: 0
     commit: 131
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 9
     mergedPR: 161
     openPR: 4
@@ -84,7 +84,7 @@ total:
   commit: 778
 ---
 path: /home/runner/.x-repo/github.com/igorshubovych/markdownlint-cli
-collectedAt: 2027-01-01T04:52:51Z
+collectedAt: 2027-01-02T04:22:48Z
 loc:
   Json:
     code: 7545
